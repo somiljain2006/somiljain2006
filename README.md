@@ -43,11 +43,11 @@ Currently, I work as a Software Developer at Software Incubator, where I develop
 ## ⚡ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#23767](https://github.com/netbox-community/netbox/issues/23767#issuecomment-7241779472) in [netbox-community/netbox](https://github.com/netbox-community/netbox)
-2. 💪 Opened PR [#20284](https://github.com/ckeditor/ckeditor5/pull/20284) in [ckeditor/ckeditor5](https://github.com/ckeditor/ckeditor5)
-3. 💪 Opened PR [#2932](https://github.com/jenkinsci/configuration-as-code-plugin/pull/2932) in [jenkinsci/configuration-as-code-plugin](https://github.com/jenkinsci/configuration-as-code-plugin)
-4. 🎉 Merged PR [#2917](https://github.com/jenkinsci/configuration-as-code-plugin/pull/2917) in [jenkinsci/configuration-as-code-plugin](https://github.com/jenkinsci/configuration-as-code-plugin)
-5. 💪 Opened PR [#20697](https://github.com/crate/crate/pull/20697) in [crate/crate](https://github.com/crate/crate)
+1. 🎉 Merged PR [#2932](https://github.com/jenkinsci/configuration-as-code-plugin/pull/2932) in [jenkinsci/configuration-as-code-plugin](https://github.com/jenkinsci/configuration-as-code-plugin)
+2. 🗣 Commented on [#23767](https://github.com/netbox-community/netbox/issues/23767#issuecomment-7241779472) in [netbox-community/netbox](https://github.com/netbox-community/netbox)
+3. 💪 Opened PR [#20284](https://github.com/ckeditor/ckeditor5/pull/20284) in [ckeditor/ckeditor5](https://github.com/ckeditor/ckeditor5)
+4. 💪 Opened PR [#2932](https://github.com/jenkinsci/configuration-as-code-plugin/pull/2932) in [jenkinsci/configuration-as-code-plugin](https://github.com/jenkinsci/configuration-as-code-plugin)
+5. 🎉 Merged PR [#2917](https://github.com/jenkinsci/configuration-as-code-plugin/pull/2917) in [jenkinsci/configuration-as-code-plugin](https://github.com/jenkinsci/configuration-as-code-plugin)
 <!--END_SECTION:activity-->
 
 ---
