@@ -107,6 +107,7 @@ I actively contribute to open-source projects across the **Apache, Swift, and Je
 
 | Project | Contribution | PR |
 |---|---|---|
+| **LanceDB** | Refactored merge-insert to support `Scannable` sources, with retry-safe execution, spill support, and configurable collection thresholds. | [#5360](https://github.com/lancedb/lancedb/pull/5360?utm_source=chatgpt.com) |
 | **LanceDB** | Added `wand_factor` support for synchronous and asynchronous FTS and hybrid search APIs, with validation and serialization. | [#4894](https://github.com/lancedb/lancedb/pull/4894?utm_source=chatgpt.com) |
 | **Reflex** | Added cross-platform Bun-only startup integration tests on Linux, macOS, and Windows, covering missing and outdated Node.js environments and dev/production frontend builds. | [#7899](https://github.com/reflex-dev/reflex/pull/7899) |
 | **Reflex** | Optimized dynamic JavaScript execution to enable frontend minification, reducing the shared bundle by ~88 KB (11 KB gzipped), with isolated execution scopes. | [#7870](https://github.com/reflex-dev/reflex/pull/7870) |
