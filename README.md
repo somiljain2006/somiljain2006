@@ -43,11 +43,11 @@ Currently, I work as a Software Developer at Software Incubator, where I develop
 ## ⚡ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#5397](https://github.com/lancedb/lancedb/pull/5397) in [lancedb/lancedb](https://github.com/lancedb/lancedb)
-2. 🎉 Merged PR [#5360](https://github.com/lancedb/lancedb/pull/5360) in [lancedb/lancedb](https://github.com/lancedb/lancedb)
-3. 💪 Opened PR [#5360](https://github.com/lancedb/lancedb/pull/5360) in [lancedb/lancedb](https://github.com/lancedb/lancedb)
-4. 💪 Opened PR [#2934](https://github.com/jenkinsci/configuration-as-code-plugin/pull/2934) in [jenkinsci/configuration-as-code-plugin](https://github.com/jenkinsci/configuration-as-code-plugin)
-5. 🎉 Merged PR [#4894](https://github.com/lancedb/lancedb/pull/4894) in [lancedb/lancedb](https://github.com/lancedb/lancedb)
+1. 💪 Opened PR [#148222](https://github.com/PostHog/posthog/pull/148222) in [PostHog/posthog](https://github.com/PostHog/posthog)
+2. 🗣 Commented on [#20900](https://github.com/apache/druid/pull/20900#issuecomment-7411910637) in [apache/druid](https://github.com/apache/druid)
+3. 💪 Opened PR [#5397](https://github.com/lancedb/lancedb/pull/5397) in [lancedb/lancedb](https://github.com/lancedb/lancedb)
+4. 🎉 Merged PR [#5360](https://github.com/lancedb/lancedb/pull/5360) in [lancedb/lancedb](https://github.com/lancedb/lancedb)
+5. 💪 Opened PR [#5360](https://github.com/lancedb/lancedb/pull/5360) in [lancedb/lancedb](https://github.com/lancedb/lancedb)
 <!--END_SECTION:activity-->
 
 ---
