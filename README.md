@@ -43,11 +43,11 @@ Currently, I work as a Software Developer at Software Incubator, where I develop
 ## ⚡ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#365](https://github.com/Blockstream/Jade/pull/365) in [Blockstream/Jade](https://github.com/Blockstream/Jade)
-2. 🗣 Commented on [#365](https://github.com/Blockstream/Jade/pull/365#issuecomment-7460608981) in [Blockstream/Jade](https://github.com/Blockstream/Jade)
-3. 💪 Opened PR [#365](https://github.com/Blockstream/Jade/pull/365) in [Blockstream/Jade](https://github.com/Blockstream/Jade)
-4. 💪 Opened PR [#148222](https://github.com/PostHog/posthog/pull/148222) in [PostHog/posthog](https://github.com/PostHog/posthog)
-5. 🗣 Commented on [#20900](https://github.com/apache/druid/pull/20900#issuecomment-7411910637) in [apache/druid](https://github.com/apache/druid)
+1. 🎉 Merged PR [#2934](https://github.com/jenkinsci/configuration-as-code-plugin/pull/2934) in [jenkinsci/configuration-as-code-plugin](https://github.com/jenkinsci/configuration-as-code-plugin)
+2. 💪 Opened PR [#10025](https://github.com/getsentry/sentry-cocoa/pull/10025) in [getsentry/sentry-cocoa](https://github.com/getsentry/sentry-cocoa)
+3. 🎉 Merged PR [#365](https://github.com/Blockstream/Jade/pull/365) in [Blockstream/Jade](https://github.com/Blockstream/Jade)
+4. 🗣 Commented on [#365](https://github.com/Blockstream/Jade/pull/365#issuecomment-7460608981) in [Blockstream/Jade](https://github.com/Blockstream/Jade)
+5. 💪 Opened PR [#365](https://github.com/Blockstream/Jade/pull/365) in [Blockstream/Jade](https://github.com/Blockstream/Jade)
 <!--END_SECTION:activity-->
 
 ---
