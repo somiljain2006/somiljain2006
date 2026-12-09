@@ -43,11 +43,11 @@ Currently, I work as a Software Developer at Software Incubator, where I develop
 ## ⚡ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#2934](https://github.com/jenkinsci/configuration-as-code-plugin/pull/2934) in [jenkinsci/configuration-as-code-plugin](https://github.com/jenkinsci/configuration-as-code-plugin)
-2. 💪 Opened PR [#10025](https://github.com/getsentry/sentry-cocoa/pull/10025) in [getsentry/sentry-cocoa](https://github.com/getsentry/sentry-cocoa)
-3. 🎉 Merged PR [#365](https://github.com/Blockstream/Jade/pull/365) in [Blockstream/Jade](https://github.com/Blockstream/Jade)
-4. 🗣 Commented on [#365](https://github.com/Blockstream/Jade/pull/365#issuecomment-7460608981) in [Blockstream/Jade](https://github.com/Blockstream/Jade)
-5. 💪 Opened PR [#365](https://github.com/Blockstream/Jade/pull/365) in [Blockstream/Jade](https://github.com/Blockstream/Jade)
+1. 💪 Opened PR [#2941](https://github.com/jenkinsci/configuration-as-code-plugin/pull/2941) in [jenkinsci/configuration-as-code-plugin](https://github.com/jenkinsci/configuration-as-code-plugin)
+2. 🎉 Merged PR [#2934](https://github.com/jenkinsci/configuration-as-code-plugin/pull/2934) in [jenkinsci/configuration-as-code-plugin](https://github.com/jenkinsci/configuration-as-code-plugin)
+3. 💪 Opened PR [#10025](https://github.com/getsentry/sentry-cocoa/pull/10025) in [getsentry/sentry-cocoa](https://github.com/getsentry/sentry-cocoa)
+4. 🎉 Merged PR [#365](https://github.com/Blockstream/Jade/pull/365) in [Blockstream/Jade](https://github.com/Blockstream/Jade)
+5. 🗣 Commented on [#365](https://github.com/Blockstream/Jade/pull/365#issuecomment-7460608981) in [Blockstream/Jade](https://github.com/Blockstream/Jade)
 <!--END_SECTION:activity-->
 
 ---
