@@ -43,11 +43,11 @@ Currently, I work as a Software Developer at Software Incubator, where I develop
 ## ⚡ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#8299](https://github.com/feldera/feldera/pull/8299) in [feldera/feldera](https://github.com/feldera/feldera)
-2. 💪 Opened PR [#2941](https://github.com/jenkinsci/configuration-as-code-plugin/pull/2941) in [jenkinsci/configuration-as-code-plugin](https://github.com/jenkinsci/configuration-as-code-plugin)
-3. 🎉 Merged PR [#2934](https://github.com/jenkinsci/configuration-as-code-plugin/pull/2934) in [jenkinsci/configuration-as-code-plugin](https://github.com/jenkinsci/configuration-as-code-plugin)
-4. 💪 Opened PR [#10025](https://github.com/getsentry/sentry-cocoa/pull/10025) in [getsentry/sentry-cocoa](https://github.com/getsentry/sentry-cocoa)
-5. 🎉 Merged PR [#365](https://github.com/Blockstream/Jade/pull/365) in [Blockstream/Jade](https://github.com/Blockstream/Jade)
+1. 💪 Opened PR [#16903](https://github.com/appwrite/appwrite/pull/16903) in [appwrite/appwrite](https://github.com/appwrite/appwrite)
+2. 💪 Opened PR [#8299](https://github.com/feldera/feldera/pull/8299) in [feldera/feldera](https://github.com/feldera/feldera)
+3. 💪 Opened PR [#2941](https://github.com/jenkinsci/configuration-as-code-plugin/pull/2941) in [jenkinsci/configuration-as-code-plugin](https://github.com/jenkinsci/configuration-as-code-plugin)
+4. 🎉 Merged PR [#2934](https://github.com/jenkinsci/configuration-as-code-plugin/pull/2934) in [jenkinsci/configuration-as-code-plugin](https://github.com/jenkinsci/configuration-as-code-plugin)
+5. 💪 Opened PR [#10025](https://github.com/getsentry/sentry-cocoa/pull/10025) in [getsentry/sentry-cocoa](https://github.com/getsentry/sentry-cocoa)
 <!--END_SECTION:activity-->
 
 ---
