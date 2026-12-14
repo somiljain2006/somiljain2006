@@ -43,11 +43,11 @@ Currently, I work as a Software Developer at Software Incubator, where I develop
 ## ⚡ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#3003](https://github.com/jenkinsci/configuration-as-code-plugin/pull/3003) in [jenkinsci/configuration-as-code-plugin](https://github.com/jenkinsci/configuration-as-code-plugin)
-2. 🗣 Commented on [#2997](https://github.com/jenkinsci/configuration-as-code-plugin/issues/2997#issuecomment-7652494387) in [jenkinsci/configuration-as-code-plugin](https://github.com/jenkinsci/configuration-as-code-plugin)
-3. 🗣 Commented on [#77](https://github.com/jenkinsci/update-sites-manager-plugin/pull/77#issuecomment-7652014782) in [jenkinsci/update-sites-manager-plugin](https://github.com/jenkinsci/update-sites-manager-plugin)
-4. 🗣 Commented on [#2952](https://github.com/jenkinsci/configuration-as-code-plugin/issues/2952#issuecomment-7651882677) in [jenkinsci/configuration-as-code-plugin](https://github.com/jenkinsci/configuration-as-code-plugin)
-5. 🗣 Commented on [#2996](https://github.com/jenkinsci/configuration-as-code-plugin/issues/2996#issuecomment-7651727034) in [jenkinsci/configuration-as-code-plugin](https://github.com/jenkinsci/configuration-as-code-plugin)
+1. 💪 Opened PR [#3766](https://github.com/osaurus-ai/osaurus/pull/3766) in [osaurus-ai/osaurus](https://github.com/osaurus-ai/osaurus)
+2. 💪 Opened PR [#3003](https://github.com/jenkinsci/configuration-as-code-plugin/pull/3003) in [jenkinsci/configuration-as-code-plugin](https://github.com/jenkinsci/configuration-as-code-plugin)
+3. 🗣 Commented on [#2997](https://github.com/jenkinsci/configuration-as-code-plugin/issues/2997#issuecomment-7652494387) in [jenkinsci/configuration-as-code-plugin](https://github.com/jenkinsci/configuration-as-code-plugin)
+4. 🗣 Commented on [#77](https://github.com/jenkinsci/update-sites-manager-plugin/pull/77#issuecomment-7652014782) in [jenkinsci/update-sites-manager-plugin](https://github.com/jenkinsci/update-sites-manager-plugin)
+5. 🗣 Commented on [#2952](https://github.com/jenkinsci/configuration-as-code-plugin/issues/2952#issuecomment-7651882677) in [jenkinsci/configuration-as-code-plugin](https://github.com/jenkinsci/configuration-as-code-plugin)
 <!--END_SECTION:activity-->
 
 ---
