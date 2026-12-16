@@ -43,11 +43,11 @@ Currently, I work as a Software Developer at Software Incubator, where I develop
 ## ⚡ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#21107](https://github.com/apache/druid/pull/21107) in [apache/druid](https://github.com/apache/druid)
-2. 🗣 Commented on [#21107](https://github.com/apache/druid/pull/21107#issuecomment-7728572316) in [apache/druid](https://github.com/apache/druid)
-3. 💪 Opened PR [#3789](https://github.com/osaurus-ai/osaurus/pull/3789) in [osaurus-ai/osaurus](https://github.com/osaurus-ai/osaurus)
-4. 🗣 Commented on [#21107](https://github.com/apache/druid/pull/21107#issuecomment-7725845079) in [apache/druid](https://github.com/apache/druid)
-5. 🎉 Merged PR [#3766](https://github.com/osaurus-ai/osaurus/pull/3766) in [osaurus-ai/osaurus](https://github.com/osaurus-ai/osaurus)
+1. 💪 Opened PR [#8300](https://github.com/reflex-dev/reflex/pull/8300) in [reflex-dev/reflex](https://github.com/reflex-dev/reflex)
+2. 🗣 Commented on [#16861](https://github.com/NethermindEth/nethermind/pull/16861#issuecomment-7734774466) in [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind)
+3. 🎉 Merged PR [#21107](https://github.com/apache/druid/pull/21107) in [apache/druid](https://github.com/apache/druid)
+4. 🗣 Commented on [#21107](https://github.com/apache/druid/pull/21107#issuecomment-7728572316) in [apache/druid](https://github.com/apache/druid)
+5. 💪 Opened PR [#3789](https://github.com/osaurus-ai/osaurus/pull/3789) in [osaurus-ai/osaurus](https://github.com/osaurus-ai/osaurus)
 <!--END_SECTION:activity-->
 
 ---
