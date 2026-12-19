@@ -109,6 +109,7 @@ I actively contribute to open-source projects across the **Apache, Swift, and Je
 
 | Project | Contribution | PR |
 |---|---|---|
+| **Apache Druid** | Added native string `MAX` aggregation and SQL `MAX(VARCHAR)` support, with heap, buffer, and vectorized implementations. | [#21197](https://github.com/apache/druid/pull/21197?utm_source=chatgpt.com) |
 | **Apache Druid** | Added SQL MIN support for VARCHAR columns with string aggregators and SQL integration. | [#21107](https://github.com/apache/druid/pull/21107?utm_source=chatgpt.com) |
 | **LanceDB** | Refactored merge-insert to support `Scannable` sources, with retry-safe execution, spill support, and configurable collection thresholds. | [#5360](https://github.com/lancedb/lancedb/pull/5360?utm_source=chatgpt.com) |
 | **LanceDB** | Added `wand_factor` support for synchronous and asynchronous FTS and hybrid search APIs, with validation and serialization. | [#4894](https://github.com/lancedb/lancedb/pull/4894?utm_source=chatgpt.com) |
