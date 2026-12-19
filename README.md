@@ -43,11 +43,11 @@ Currently, I work as a Software Developer at Software Incubator, where I develop
 ## ⚡ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#8387](https://github.com/reflex-dev/reflex/pull/8387) in [reflex-dev/reflex](https://github.com/reflex-dev/reflex)
-2. 🗣 Commented on [#16861](https://github.com/NethermindEth/nethermind/pull/16861#issuecomment-7847691193) in [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind)
-3. 🗣 Commented on [#16861](https://github.com/NethermindEth/nethermind/pull/16861#issuecomment-7822756407) in [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind)
-4. 💪 Opened PR [#10155](https://github.com/getsentry/sentry-cocoa/pull/10155) in [getsentry/sentry-cocoa](https://github.com/getsentry/sentry-cocoa)
-5. 💪 Opened PR [#20291](https://github.com/ckeditor/ckeditor5/pull/20291) in [ckeditor/ckeditor5](https://github.com/ckeditor/ckeditor5)
+1. 🗣 Commented on [#20785](https://github.com/apache/druid/issues/20785#issuecomment-7861778083) in [apache/druid](https://github.com/apache/druid)
+2. 🎉 Merged PR [#21197](https://github.com/apache/druid/pull/21197) in [apache/druid](https://github.com/apache/druid)
+3. 💪 Opened PR [#8387](https://github.com/reflex-dev/reflex/pull/8387) in [reflex-dev/reflex](https://github.com/reflex-dev/reflex)
+4. 🗣 Commented on [#16861](https://github.com/NethermindEth/nethermind/pull/16861#issuecomment-7847691193) in [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind)
+5. 🗣 Commented on [#16861](https://github.com/NethermindEth/nethermind/pull/16861#issuecomment-7822756407) in [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind)
 <!--END_SECTION:activity-->
 
 ---
