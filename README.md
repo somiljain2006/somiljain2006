@@ -43,11 +43,11 @@ Currently, I work as a Software Developer at Software Incubator, where I develop
 ## ⚡ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#20294](https://github.com/ckeditor/ckeditor5/pull/20294) in [ckeditor/ckeditor5](https://github.com/ckeditor/ckeditor5)
-2. 🗣 Commented on [#16861](https://github.com/NethermindEth/nethermind/pull/16861#issuecomment-7887789456) in [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind)
-3. 💪 Opened PR [#21254](https://github.com/apache/druid/pull/21254) in [apache/druid](https://github.com/apache/druid)
-4. 🗣 Commented on [#20785](https://github.com/apache/druid/issues/20785#issuecomment-7861778083) in [apache/druid](https://github.com/apache/druid)
-5. 🎉 Merged PR [#21197](https://github.com/apache/druid/pull/21197) in [apache/druid](https://github.com/apache/druid)
+1. 🗣 Commented on [#11300](https://github.com/ChainSafe/lodestar/pull/11300#issuecomment-7894500180) in [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar)
+2. 💪 Opened PR [#11300](https://github.com/ChainSafe/lodestar/pull/11300) in [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar)
+3. 🗣 Commented on [#12051](https://github.com/Consensys-Incorporated/teku/pull/12051#issuecomment-7892587739) in [Consensys-Incorporated/teku](https://github.com/Consensys-Incorporated/teku)
+4. 🗣 Commented on [#12051](https://github.com/Consensys-Incorporated/teku/pull/12051#issuecomment-7892584848) in [Consensys-Incorporated/teku](https://github.com/Consensys-Incorporated/teku)
+5. 💪 Opened PR [#12051](https://github.com/Consensys-Incorporated/teku/pull/12051) in [Consensys-Incorporated/teku](https://github.com/Consensys-Incorporated/teku)
 <!--END_SECTION:activity-->
 
 ---
