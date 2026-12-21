@@ -43,11 +43,11 @@ Currently, I work as a Software Developer at Software Incubator, where I develop
 ## ⚡ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#11300](https://github.com/ChainSafe/lodestar/pull/11300#issuecomment-7894500180) in [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar)
-2. 💪 Opened PR [#11300](https://github.com/ChainSafe/lodestar/pull/11300) in [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar)
-3. 🗣 Commented on [#12051](https://github.com/Consensys-Incorporated/teku/pull/12051#issuecomment-7892587739) in [Consensys-Incorporated/teku](https://github.com/Consensys-Incorporated/teku)
-4. 🗣 Commented on [#12051](https://github.com/Consensys-Incorporated/teku/pull/12051#issuecomment-7892584848) in [Consensys-Incorporated/teku](https://github.com/Consensys-Incorporated/teku)
-5. 💪 Opened PR [#12051](https://github.com/Consensys-Incorporated/teku/pull/12051) in [Consensys-Incorporated/teku](https://github.com/Consensys-Incorporated/teku)
+1. 💪 Opened PR [#10349](https://github.com/rilldata/rill/pull/10349) in [rilldata/rill](https://github.com/rilldata/rill)
+2. 🗣 Commented on [#11300](https://github.com/ChainSafe/lodestar/pull/11300#issuecomment-7894500180) in [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar)
+3. 💪 Opened PR [#11300](https://github.com/ChainSafe/lodestar/pull/11300) in [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar)
+4. 🗣 Commented on [#12051](https://github.com/Consensys-Incorporated/teku/pull/12051#issuecomment-7892587739) in [Consensys-Incorporated/teku](https://github.com/Consensys-Incorporated/teku)
+5. 🗣 Commented on [#12051](https://github.com/Consensys-Incorporated/teku/pull/12051#issuecomment-7892584848) in [Consensys-Incorporated/teku](https://github.com/Consensys-Incorporated/teku)
 <!--END_SECTION:activity-->
 
 ---
