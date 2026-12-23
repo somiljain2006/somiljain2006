@@ -43,11 +43,11 @@ Currently, I work as a Software Developer at Software Incubator, where I develop
 ## ⚡ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#12062](https://github.com/Consensys-Incorporated/teku/pull/12062) in [Consensys-Incorporated/teku](https://github.com/Consensys-Incorporated/teku)
-2. 🗣 Commented on [#16861](https://github.com/NethermindEth/nethermind/pull/16861#issuecomment-7943079558) in [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind)
-3. 💪 Opened PR [#543](https://github.com/xtool-org/xtool/pull/543) in [xtool-org/xtool](https://github.com/xtool-org/xtool)
-4. 🎉 Merged PR [#12051](https://github.com/Consensys-Incorporated/teku/pull/12051) in [Consensys-Incorporated/teku](https://github.com/Consensys-Incorporated/teku)
-5. 💪 Opened PR [#10349](https://github.com/rilldata/rill/pull/10349) in [rilldata/rill](https://github.com/rilldata/rill)
+1. 💪 Opened PR [#3296](https://github.com/ssvlabs/ssv/pull/3296) in [ssvlabs/ssv](https://github.com/ssvlabs/ssv)
+2. 💪 Opened PR [#12062](https://github.com/Consensys-Incorporated/teku/pull/12062) in [Consensys-Incorporated/teku](https://github.com/Consensys-Incorporated/teku)
+3. 🗣 Commented on [#16861](https://github.com/NethermindEth/nethermind/pull/16861#issuecomment-7943079558) in [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind)
+4. 💪 Opened PR [#543](https://github.com/xtool-org/xtool/pull/543) in [xtool-org/xtool](https://github.com/xtool-org/xtool)
+5. 🎉 Merged PR [#12051](https://github.com/Consensys-Incorporated/teku/pull/12051) in [Consensys-Incorporated/teku](https://github.com/Consensys-Incorporated/teku)
 <!--END_SECTION:activity-->
 
 ---
