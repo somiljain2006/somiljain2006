@@ -43,11 +43,11 @@ Currently, I work as a Software Developer at Software Incubator, where I develop
 ## ⚡ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#3296](https://github.com/ssvlabs/ssv/pull/3296) in [ssvlabs/ssv](https://github.com/ssvlabs/ssv)
-2. 🗣 Commented on [#271](https://github.com/Facets-cloud/flow/pull/271#issuecomment-8045465345) in [Facets-cloud/flow](https://github.com/Facets-cloud/flow)
-3. 💪 Opened PR [#429](https://github.com/hotdata-dev/cli/pull/429) in [hotdata-dev/cli](https://github.com/hotdata-dev/cli)
-4. 💪 Opened PR [#271](https://github.com/Facets-cloud/flow/pull/271) in [Facets-cloud/flow](https://github.com/Facets-cloud/flow)
-5. 💪 Opened PR [#8519](https://github.com/reflex-dev/reflex/pull/8519) in [reflex-dev/reflex](https://github.com/reflex-dev/reflex)
+1. 🎉 Merged PR [#16861](https://github.com/NethermindEth/nethermind/pull/16861) in [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind)
+2. ❌ Closed PR [#3296](https://github.com/ssvlabs/ssv/pull/3296) in [ssvlabs/ssv](https://github.com/ssvlabs/ssv)
+3. 🗣 Commented on [#271](https://github.com/Facets-cloud/flow/pull/271#issuecomment-8045465345) in [Facets-cloud/flow](https://github.com/Facets-cloud/flow)
+4. 💪 Opened PR [#429](https://github.com/hotdata-dev/cli/pull/429) in [hotdata-dev/cli](https://github.com/hotdata-dev/cli)
+5. 💪 Opened PR [#271](https://github.com/Facets-cloud/flow/pull/271) in [Facets-cloud/flow](https://github.com/Facets-cloud/flow)
 <!--END_SECTION:activity-->
 
 ---
