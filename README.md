@@ -22,11 +22,11 @@ Currently, I work as a Software Developer at Software Incubator, where I develop
 ## ⚡ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#12096](https://github.com/Consensys-Incorporated/teku/pull/12096) in [Consensys-Incorporated/teku](https://github.com/Consensys-Incorporated/teku)
-2. 🗣 Commented on [#2658](https://github.com/jenkinsci/job-dsl-plugin/pull/2658#issuecomment-8097246432) in [jenkinsci/job-dsl-plugin](https://github.com/jenkinsci/job-dsl-plugin)
-3. 🎉 Merged PR [#12062](https://github.com/Consensys-Incorporated/teku/pull/12062) in [Consensys-Incorporated/teku](https://github.com/Consensys-Incorporated/teku)
-4. 🎉 Merged PR [#16861](https://github.com/NethermindEth/nethermind/pull/16861) in [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind)
-5. ❌ Closed PR [#3296](https://github.com/ssvlabs/ssv/pull/3296) in [ssvlabs/ssv](https://github.com/ssvlabs/ssv)
+1. 🗣 Commented on [#1355](https://github.com/jenkinsci/configuration-as-code-plugin/issues/1355#issuecomment-8102931732) in [jenkinsci/configuration-as-code-plugin](https://github.com/jenkinsci/configuration-as-code-plugin)
+2. 💪 Opened PR [#3304](https://github.com/ssvlabs/ssv/pull/3304) in [ssvlabs/ssv](https://github.com/ssvlabs/ssv)
+3. 🎉 Merged PR [#2658](https://github.com/jenkinsci/job-dsl-plugin/pull/2658) in [jenkinsci/job-dsl-plugin](https://github.com/jenkinsci/job-dsl-plugin)
+4. 💪 Opened PR [#17256](https://github.com/NethermindEth/nethermind/pull/17256) in [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind)
+5. 💪 Opened PR [#12096](https://github.com/Consensys-Incorporated/teku/pull/12096) in [Consensys-Incorporated/teku](https://github.com/Consensys-Incorporated/teku)
 <!--END_SECTION:activity-->
 
 ---
