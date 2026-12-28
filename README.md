@@ -22,11 +22,11 @@ Currently, I work as a Software Developer at Software Incubator, where I develop
 ## ⚡ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#6977](https://github.com/apache/jmeter/pull/6977) in [apache/jmeter](https://github.com/apache/jmeter)
-2. 💪 Opened PR [#3675](https://github.com/vapor/vapor/pull/3675) in [vapor/vapor](https://github.com/vapor/vapor)
-3. 🗣 Commented on [#1355](https://github.com/jenkinsci/configuration-as-code-plugin/issues/1355#issuecomment-8102931732) in [jenkinsci/configuration-as-code-plugin](https://github.com/jenkinsci/configuration-as-code-plugin)
-4. 💪 Opened PR [#3304](https://github.com/ssvlabs/ssv/pull/3304) in [ssvlabs/ssv](https://github.com/ssvlabs/ssv)
-5. 🎉 Merged PR [#2658](https://github.com/jenkinsci/job-dsl-plugin/pull/2658) in [jenkinsci/job-dsl-plugin](https://github.com/jenkinsci/job-dsl-plugin)
+1. 💪 Opened PR [#15711](https://github.com/dagger/dagger/pull/15711) in [dagger/dagger](https://github.com/dagger/dagger)
+2. 💪 Opened PR [#6977](https://github.com/apache/jmeter/pull/6977) in [apache/jmeter](https://github.com/apache/jmeter)
+3. 💪 Opened PR [#3675](https://github.com/vapor/vapor/pull/3675) in [vapor/vapor](https://github.com/vapor/vapor)
+4. 🗣 Commented on [#1355](https://github.com/jenkinsci/configuration-as-code-plugin/issues/1355#issuecomment-8102931732) in [jenkinsci/configuration-as-code-plugin](https://github.com/jenkinsci/configuration-as-code-plugin)
+5. 💪 Opened PR [#3304](https://github.com/ssvlabs/ssv/pull/3304) in [ssvlabs/ssv](https://github.com/ssvlabs/ssv)
 <!--END_SECTION:activity-->
 
 ---
