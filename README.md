@@ -22,11 +22,11 @@ Currently, I work as a Software Developer at Software Incubator, where I develop
 ## ⚡ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#8581](https://github.com/blinklabs-io/dingo/pull/8581) in [blinklabs-io/dingo](https://github.com/blinklabs-io/dingo)
-2. 🗣 Commented on [#13012](https://github.com/shapeshift/web/pull/13012#issuecomment-8236406407) in [shapeshift/web](https://github.com/shapeshift/web)
-3. 💪 Opened PR [#13012](https://github.com/shapeshift/web/pull/13012) in [shapeshift/web](https://github.com/shapeshift/web)
-4. 🎉 Merged PR [#8501](https://github.com/blinklabs-io/dingo/pull/8501) in [blinklabs-io/dingo](https://github.com/blinklabs-io/dingo)
-5. 🗣 Commented on [#8501](https://github.com/blinklabs-io/dingo/pull/8501#issuecomment-8220359537) in [blinklabs-io/dingo](https://github.com/blinklabs-io/dingo)
+1. 💪 Opened PR [#7594](https://github.com/horizontalsystems/unstoppable-wallet-ios/pull/7594) in [horizontalsystems/unstoppable-wallet-ios](https://github.com/horizontalsystems/unstoppable-wallet-ios)
+2. 🗣 Commented on [#8581](https://github.com/blinklabs-io/dingo/pull/8581#issuecomment-8249029682) in [blinklabs-io/dingo](https://github.com/blinklabs-io/dingo)
+3. 💪 Opened PR [#8581](https://github.com/blinklabs-io/dingo/pull/8581) in [blinklabs-io/dingo](https://github.com/blinklabs-io/dingo)
+4. 🗣 Commented on [#13012](https://github.com/shapeshift/web/pull/13012#issuecomment-8236406407) in [shapeshift/web](https://github.com/shapeshift/web)
+5. 💪 Opened PR [#13012](https://github.com/shapeshift/web/pull/13012) in [shapeshift/web](https://github.com/shapeshift/web)
 <!--END_SECTION:activity-->
 
 ---
