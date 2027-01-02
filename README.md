@@ -82,6 +82,7 @@ I actively contribute to open-source projects across the **Apache, Swift, and Je
 
 | Project | Contribution | PR |
 |---|---|---|
+| **Nethermind** | Updated P2P version validation to accept versions ≥ 4 per EIP-8. | [#17256](https://github.com/NethermindEth/nethermind/pull/17256?utm_source=chatgpt.com) |
 | **Teku** | Added selective signature verification for backfilled Gloas execution payload envelopes, batching eligible signatures and testing valid, invalid, and reused builder indices. | [#12062](https://github.com/Consensys-Incorporated/teku/pull/12062?utm_source=chatgpt.com) |
 | **Apache Druid** | Added native string `MAX` aggregation and SQL `MAX(VARCHAR)` support, with heap, buffer, and vectorized implementations. | [#21197](https://github.com/apache/druid/pull/21197?utm_source=chatgpt.com) |
 | **Apache Druid** | Added SQL MIN support for VARCHAR columns with string aggregators and SQL integration. | [#21107](https://github.com/apache/druid/pull/21107?utm_source=chatgpt.com) |
